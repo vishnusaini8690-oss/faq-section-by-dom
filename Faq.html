@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Faq Section</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 800px;
+            border: 2px solid red;
+            padding: 10px;
+            margin: 40px auto;
+        }
+
+        .accord-container {
+            margin-bottom: 10px;
+            padding: 10px;
+        }
+
+        .accord-title {
+            box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+            background-color: #ff7b00;
+            color: white;
+            padding: 10px;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+        .accord-content {
+            background-color: white;
+            box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+
+            height: 0;
+            overflow: hidden;
+            transition: 300ms;
+            text-align: justify;
+        }
+
+        .open {
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="accord-container">
+            <div class="accord-title">
+                <h2>Can I track the location of my booked bus online?</h2>
+            </div>
+            <div class="accord-content ">
+
+                Yes, you can track your bus online by using our bus tracking app feature called “Track My Bus”. This
+                feature allows passengers and their families to track the live bus location. You may follow your bus
+                on a map and use the information to plan your trip to the boarding point and to get off at the
+                correct stop. Family and friends may also check the bus position to schedule pick-ups and ensure
+                safety.
+
+            </div>
+        </div>
+        <div class="accord-container">
+            <div class="accord-title">
+                <h2>What are the advantages of bus ticket booking with redBus?</h2>
+            </div>
+            <div class="accord-content">
+
+                Booking bus tickets online on redBus is increasingly becoming the preferred choice for travellers
+                due to its numerous advantages over traditional methods. With redBus, customers can book their bus
+                tickets effortlessly from the comfort of their homes, avoiding the inconvenience of standing in long
+                lines at bus stations or travel agencies. Online bus booking offers the luxury of comparing
+                different bus schedules and operators and presents various discount offers and exclusive deals,
+
+            </div>
+        </div>
+
+        <div class="accord-container">
+            <div class="accord-title">
+                <h2>What are the advantages of bus ticket booking with redBus?</h2>
+            </div>
+            <div class="accord-content">
+
+                Booking bus tickets online on redBus is increasingly becoming the preferred choice for travellers
+                due to its numerous advantages over traditional methods. With redBus, customers can book their bus
+                tickets effortlessly from the comfort of their homes, avoiding the inconvenience of standing in long
+                lines at bus stations or travel agencies. Online bus booking offers the luxury of comparing
+                different bus schedules and operators and presents various discount offers and exclusive deals,
+
+            </div>
+        </div>
+               <div class="accord-container">
+            <div class="accord-title">
+                <h2>What are the advantages of bus ticket booking with redBus?</h2>
+            </div>
+            <div class="accord-content">
+
+                Booking bus tickets online on redBus is increasingly becoming the preferred choice for travellers
+                due to its numerous advantages over traditional methods. With redBus, customers can book their bus
+                tickets effortlessly from the comfort of their homes, avoiding the inconvenience of standing in long
+                lines at bus stations or travel agencies. Online bus booking offers the luxury of comparing
+                different bus schedules and operators and presents various discount offers and exclusive deals,
+
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        var accordTitle = document.querySelectorAll(".accord-title");
+        for (let title of accordTitle) {
+            title.addEventListener("click", function () {
+                var openContent = document.querySelector(".open");
+                if (openContent != null) {
+                    openContent.classList.remove("open")
+                    openContent.style = "";
+                }
+
+                var accordContent = title.nextElementSibling;
+                if (accordContent == openContent) return
+                accordContent.classList.add("open")
+                accordContent.style.height = accordContent.scrollHeight + 40 + "px"
+
+
+            })
+        }
+    </script>
+
+</body>
+
+</html>
